@@ -1,0 +1,16 @@
+[package]
+name = "broadcast-worker"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "linux-broadcast-afx"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+broadcast-afx = { path = "../afx" }
+broadcast-transport = { path = "../transport" }
+libc = "0.2"

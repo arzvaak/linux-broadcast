@@ -1,0 +1,15 @@
+[package]
+name = "broadcast-cli"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[[bin]]
+name = "linux-broadcastctl"
+path = "src/main.rs"
+
+[dependencies]
+anyhow = "1"
+broadcast-protocol = { path = "../protocol" }
+serde_json = "1"

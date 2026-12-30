@@ -1,0 +1,24 @@
+[package]
+name = "broadcast-service"
+version.workspace=true
+edition.workspace=true
+license.workspace=true
+
+[dependencies]
+broadcast-afx = { path="../afx" }
+broadcast-transport = { path = "../transport" }
+arc-swap = "1"
+tempfile = "3"
+broadcast-protocol = { path="../protocol" }
+broadcast-policy = { path="../policy" }
+anyhow = "1"
+serde_json = "1"
+serde = { version="1", features=["derive"] }
+pipewire = { version="0.10.1", features=["v0_3_65"] }
+spa-sys = { package="libspa-sys",version="0.10.1" }
+ksni = { version="0.3",features=["blocking"] }
+
+[dev-dependencies]
+libc = "0.2"
+hound = "3.5"
+nvml-wrapper = "0.13"

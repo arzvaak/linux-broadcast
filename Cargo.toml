@@ -1,0 +1,15 @@
+[workspace]
+members = ["crates/*"]
+exclude = ["ui/src-tauri"]
+resolver = "3"
+
+[workspace.package]
+version = "1.0.0-alpha.1"
+edition = "2024"
+license = "MIT"
+
+[profile.dev]
+debug = 0
+
+[profile.release]
+strip = "symbols"

@@ -1,0 +1,13 @@
+[package]
+name = "broadcast-workspace"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+broadcast-policy = { path = "../policy" }
+libc = "0.2"

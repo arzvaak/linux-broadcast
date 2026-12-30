@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<component type="desktop-application">
+  <id>io.github.arzvaak.LinuxBroadcastNext</id>
+  <name>Linux Broadcast Next</name>
+  <summary>Remove background noise from your microphone</summary>
+  <metadata_license>CC0-1.0</metadata_license>
+  <project_license>MIT AND LicenseRef-NVIDIA-Proprietary</project_license>
+  <developer id="io.github.arzvaak"><name>Ayush</name></developer>
+  <content_rating type="oars-1.1"/>
+  <description><p>Use an NVIDIA RTX GPU to clean up microphone audio for calls, recordings and streams. The package includes the noise removal, room echo and Studio Voice models for the RTX generation shown in the installer filename.</p></description>
+  <launchable type="desktop-id">io.github.arzvaak.LinuxBroadcastNext.desktop</launchable>
+  <url type="homepage">https://arzvaak.github.io/linux-broadcast/</url>
+</component>

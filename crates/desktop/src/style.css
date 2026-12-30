@@ -1,0 +1,32 @@
+.console {
+  background: linear-gradient(110deg, #162429 15%, #163732);
+  color: #f4fff9;
+  border-radius: 18px;
+  padding: 19px 22px 20px;
+}
+.console .meter { color: #bed2d1; font-size: .9em; }
+.console .phase { color: #abccc9; font-weight: 600; }
+.console .phase.live { color: #60efbc; }
+.console .output-title { font-size: 1.34em; font-weight: 750; }
+.console button.power {
+  min-width: 70px;
+  min-height: 32px;
+  border-radius: 100px;
+  background: #6bf0bd;
+  color: #09382d;
+  font-weight: 700;
+  padding: 5px 18px;
+}
+.console button.power:hover { background: #98ffda; }
+.console button.power:active { background: #41d7a1; }
+.console button.power.stop { background: #31494b; color: #f1fffb; }
+.console button.power.stop:hover { background: #435e60; }
+.console button.power:disabled { opacity: .55; }
+.numeric { font-feature-settings: "tnum"; }
+.tuning { padding: 10px 16px 8px; }
+.tuning scale { padding: 10px 6px; }
+.tuning .numeric { font-weight: bold; }
+.notice { border-radius: 12px; padding: 12px; background: alpha(@warning_color, .12); }
+.tuning scale highlight { background-color: #1fa583; }
+.footer-text { opacity: .77; }
+.console button.power:focus-visible { outline: 2px solid white; outline-offset: 3px; }

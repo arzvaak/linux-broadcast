@@ -1,0 +1,13 @@
+[package]
+name = "broadcast-transport"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish = false
+
+[dependencies]
+anyhow = "1"
+broadcast-policy = { path = "../policy" }
+libc = "0.2"
+memmap2 = "0.9"
+tempfile = "3"

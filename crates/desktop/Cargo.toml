@@ -1,0 +1,16 @@
+[package]
+name = "broadcast-desktop"
+version.workspace = true
+license.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "linux-broadcast-gtk"
+path = "src/main.rs"
+
+[dependencies]
+adw = { package = "libadwaita", version = "0.9", features = ["v1_4", "gtk_v4_10"] }
+broadcast-protocol = { path = "../protocol" }
+pipewire = { version = "0.10.1", features = ["v0_3_65"] }
+spa-sys = { package = "libspa-sys", version = "0.10.1" }
+anyhow = "1"

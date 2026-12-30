@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Linux Broadcast Next
+Comment=Remove background noise from your microphone
+Exec=/usr/lib/linux-broadcast-next/linux-broadcast-gtk
+Icon=io.github.arzvaak.LinuxBroadcastNext
+Categories=AudioVideo;Audio;
+Keywords=Microphone;Noise;NVIDIA;RTX;
+Terminal=false
